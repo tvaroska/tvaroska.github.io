@@ -16,4 +16,4 @@ Personal technical and executive homepage served at `https://tvaroska.github.io`
 1. **Zero Build Bloat & Zero GitHub Actions:** Serve pure static files from `main` with `.nojekyll`. Never add `.github/workflows/`, Jekyll `_config.yml`, or npm/bundler toolchains.
 2. **Air Gap, Privacy & COI Guardrails:** Keep 100% free of corporate customer names, internal identifiers, private personal cluster URLs, and family/student details. All advisory copy must explicitly state personal-capacity and conflict-of-interest boundaries.
 3. **Voice & Anti-Slop Discipline:** First-person Boris voice, plain systems nouns, **Ports, Adapters, and Contracts** terminology, zero Unicode em-dashes, zero arrow tokens, and zero banned AI buzzwords.
-4. **Verification Gate:** Run `python3 -m unittest discover -s tests -v` (or `proj-test tvaroska.github.io`) before committing.
+4. **Verification Gate:** Run `python3 -m unittest discover -s tests -v` (or `gate test tvaroska.github.io`) before committing.
